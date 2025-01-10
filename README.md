@@ -1,9 +1,9 @@
 ## Fortran codes for numerical integral of terrain Helmert condensation effects on various field elements
 https://www.zcyphygeodesy.com/en/h-nd-129.html
 ## [Algorithm purpose]
-    Using the rigorous numerical integral algorithm, from the ground digital elevation model and ground ellipsoidal height grid, compute the terrain Helmert condensation effects on the height anomaly (m), gravity (anomaly/disturbance, mGal), vertical deflection (ʺ, to south, to west) or (disturbing) gravity gradient (E, radial) on or outside the geoid.
-    Since the normal gravity field keeps unchanged, the terrain Helmert condensation effect on the gravity disturbance and gravity anomaly is always equal to the terrain Helmert condensation effect on gravity.
-    Compared with local terrain effects, terrain Helmert condensation has more ultrashort wave components. Affected by the continental topography, there is terrain Helmert condensation in the nearshore sea area, and the terrain Helmert condensation in the deep ocean area is equal to zero.
+&emsp;```Using the rigorous numerical integral algorithm, from the ground digital elevation model and ground ellipsoidal height grid, compute the terrain Helmert condensation effects on the height anomaly (m), gravity (anomaly/disturbance, mGal), vertical deflection (ʺ, to south, to west) or (disturbing) gravity gradient (E, radial) on or outside the geoid.```  
+&emsp;```Since the normal gravity field keeps unchanged, the terrain Helmert condensation effect on the gravity disturbance and gravity anomaly is always equal to the terrain Helmert condensation effect on gravity.```  
+&emsp;```Compared with local terrain effects, terrain Helmert condensation has more ultrashort wave components. Affected by the continental topography, there is terrain Helmert condensation in the nearshore sea area, and the terrain Helmert condensation in the deep ocean area is equal to zero.```
 ![](https://24192633.s21i.faiusr.com/2/ABUIABACGAAg7OzltwYoxPn2hAMwpQ047gg.jpg)
 ## [Main program for test entrance]
     TerrainHelmertintgrl.f90
